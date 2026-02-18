@@ -1,5 +1,4 @@
-use serve::{Deserialize, Serialize};
-use uuid::Uuid;
+use serde::{Deserialize};
 
 #[derive(Deserialize)]
 pub struct AmountRequest {
